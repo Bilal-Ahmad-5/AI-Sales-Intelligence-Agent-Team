@@ -2,8 +2,6 @@
 
 A multi-agent AI pipeline that generates competitive sales battle cards in real-time, built with [Google ADK](https://google.github.io/adk-docs/) and Gemini 3.
 
-**Give it a competitor + your product** → Get a complete battle card with positioning strategies, objection handling scripts, and visual comparisons.
-
 ## Features
 
 - 🔍 **Live Research** - Real-time web search for competitor intelligence
@@ -25,30 +23,6 @@ Given a competitor and your product, the pipeline automatically:
 5. **Generates objection scripts** - Top 10 objections with responses
 6. **Builds battle card** - Professional HTML for sales reps
 7. **Creates comparison chart** - Visual feature-by-feature comparison
-
-## Quick Start
-
-### 1. Navigate to Project
-```bash
-cd awesome-llm-apps/advanced_ai_agents/multi_agent_apps/agent_team/ai_sales_intelligence_team
-```
-
-### 2. Set Environment
-```bash
-export GOOGLE_API_KEY=your_api_key
-```
-
-### 3. Install & Run
-```bash
-pip install -r requirements.txt
-adk web
-```
-
-### 4. Try It
-Open `http://localhost:8000` and try:
-- *"Create a battle card for Salesforce. We sell HubSpot."*
-- *"Battle card against Slack - we're selling Microsoft Teams"*
-- *"Help me compete against Zendesk, I sell Freshdesk"*
 
 ## Example Prompts
 
@@ -209,9 +183,6 @@ Artifacts: battle_card.html, comparison_chart.png
 - Objection handling cheat sheet
 - Killer questions
 - Landmines to set
-
-**Artifact:** `battle_card_TIMESTAMP.html`
-
 ---
 
 ### Stage 7: Comparison Chart Agent
